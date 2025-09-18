@@ -1,2 +1,2 @@
 # DataAnalysis
-## Repository for 'Open-Source-based Data Analysis' course @ KNOU
+## Repository for 'Data Analysis with Open Sources' course @ KNOU
